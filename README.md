@@ -171,6 +171,10 @@ if ($predicate instanceof Provenance) {
 }
 ```
 
+## Further reading
+
+- [Consuming provenance and verification summaries](docs/consuming-provenance.md)
+
 ## License
 
 MIT — see [LICENSE](LICENSE). Independent, clean-room implementation of the SLSA
